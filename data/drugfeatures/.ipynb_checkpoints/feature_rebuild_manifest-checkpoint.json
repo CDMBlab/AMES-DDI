@@ -1,0 +1,34 @@
+{
+  "num_drugs": 569,
+  "drug_ids_head": [
+    "DB00006",
+    "DB00035",
+    "DB00091",
+    "DB00115",
+    "DB00122"
+  ],
+  "pubchem_backend": "proxy",
+  "molformer_backend": "proxy",
+  "align_backend": "rdkit_projected",
+  "seed": 2026,
+  "files": [
+    "S0_DDIMDL_alignn_emb_cross1.npy",
+    "S0_DDIMDL_alignn_emb_cross2.npy",
+    "S0_DDIMDL_alignn_emb_cross3.npy",
+    "S0_DDIMDL_alignn_emb_cross4.npy",
+    "S0_DDIMDL_alignn_emb_cross5.npy",
+    "S1_alignn_DDIMDL_emb1.npy",
+    "S1_alignn_DDIMDL_emb2.npy",
+    "S1_alignn_DDIMDL_emb3.npy",
+    "S1_alignn_DDIMDL_emb4.npy",
+    "S1_alignn_DDIMDL_emb5.npy",
+    "S2_align_DDIMDL_emb1.npy",
+    "S2_align_DDIMDL_emb2.npy",
+    "S2_align_DDIMDL_emb3.npy",
+    "S2_align_DDIMDL_emb4.npy",
+    "S2_align_DDIMDL_emb5.npy",
+    "molformer_DDIMDL.npy",
+    "morgen_fingerprint_DDIMDL.npy",
+    "pubchem_fingerprint_DDIMDL.npy"
+  ]
+}
